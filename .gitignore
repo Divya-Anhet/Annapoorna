@@ -1,0 +1,39 @@
+# Environment & Credentials
+.env
+.env.*
+!.env.example
+auth.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Dependencies
+vendor/
+node_modules/
+
+# Runtime, Logs, PIDs & Local Databases
+*.log
+*.pid
+*.sqlite
+*.sqlite*
+*.db
+local-server/httpd.pid
+
+# Generated Build & Cache Artifacts
+*.ipk
+.phpunit.result.cache
+.phpunit.cache/
+.phpactor.json
+ANPOR_SMS_V1/public/build/
+ANPOR_SMS_V1/public/hot
+ANPOR_SMS_V1/public/storage
+
+# IDE & OS Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.fleet/
+.nova/
+.zed/
